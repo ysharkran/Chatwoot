@@ -5,7 +5,7 @@ get:
     - name: id
       in: path
       type: number
-      description: ID of contact
+      description: id of the contact
       required: true
   responses:
     200:
