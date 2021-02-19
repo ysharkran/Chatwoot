@@ -11,6 +11,8 @@
         :contact="contact"
         :in-progress="uiFlags.isUpdating"
         :on-submit="onSubmit"
+        @success="onSuccess"
+        @cancel="onCancel"
       />
     </div>
   </woot-modal>
@@ -43,6 +45,9 @@ export default {
 
   methods: {
     onCancel() {
+      this.$emit('cancel');
+    },
+    onSuccess() {
       this.$emit('cancel');
     },
     async onSubmit(contactItem) {
